@@ -28,8 +28,6 @@ The project consists of two separate Java source files.
 | `ObliqueTriangleSolver.java` | Domain/Model Class. Contains private attributes, constructors, getters, validated setters, mathematical calculations, and the parameter sweep. Does not contain Scanner input. |
 | `Main.java` | Driver Class. Handles the menu, user input through Scanner, and display of results. |
 
-The model class also contains a nested `TriangleSolution` class that stores the calculated sides, angles, area, and perimeter.
-
 
 ## 3. Mathematical Formulas Used
 
