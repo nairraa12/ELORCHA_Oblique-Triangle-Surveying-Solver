@@ -33,68 +33,49 @@ The model class also contains a nested `TriangleSolution` class that stores the 
 
 ## 3. Mathematical Formulas Used
 
-The program uses the following formulas:
+The program uses the following mathematical formulas:
 
-### Law of Sines
+### 1. Law of Sines
 
-\[
-\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}
-\]
+a / sin(A) = b / sin(B) = c / sin(C)
 
-Used in ASA and SSA calculations.
+Used to calculate missing sides and angles in ASA and SSA methods.
 
-### Law of Cosines
+### 2. Law of Cosines
 
-\[
-c^2=a^2+b^2-2ab\cos C
-\]
+c² = a² + b² - 2ab cos(C)
 
-\[
-\cos A=\frac{b^2+c^2-a^2}{2bc}
-\]
+cos(A) = (b² + c² - a²) / (2bc)
 
-Used in SSS and SAS calculations.
+Used to calculate missing sides and angles in SSS and SAS methods.
 
-### Sum of Interior Angles
+### 3. Sum of Interior Angles
 
-\[
-A+B+C=180^\circ
-\]
+A + B + C = 180°
 
-Used to calculate missing angles.
+Used to calculate the missing angle of a triangle.
 
-### Heron's Formula
+### 4. Heron's Formula
 
-\[
-s=\frac{a+b+c}{2}
-\]
+s = (a + b + c) / 2
 
-\[
-Area=\sqrt{s(s-a)(s-b)(s-c)}
-\]
+Area = √[s(s - a)(s - b)(s - c)]
 
-Used to calculate the area using the three side lengths.
+Used to calculate the area of a triangle using its three side lengths.
 
-### Perimeter Formula
+### 5. Perimeter Formula
 
-\[
-P=a+b+c
-\]
+P = a + b + c
 
-Used to calculate the total length of the triangle's sides.
+Used to calculate the total length of the three sides.
 
-### Parameter Sweep Formula
+### 6. Parametric Sweep Formulas
 
-\[
-c=\sqrt{a^2+b^2-2ab\cos C}
-\]
+c = √[a² + b² - 2ab cos(C)]
 
-\[
-Area=\frac{1}{2}ab\sin C
-\]
+Area = (1/2)ab sin(C)
 
-Used to calculate the third side and area while varying the included angle.
-
+Used to calculate the missing side and area while changing the included angle (C), with sides A and B kept constant.
 
 
 ## 4. AI Usage Disclosure
